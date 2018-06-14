@@ -1,6 +1,4 @@
-# Abbreviations
-
-## Descriptions of plays:
+# Descriptions of plays
 ```
 {
 	'OF': 'Offensive Foul (3)',
